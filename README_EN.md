@@ -73,6 +73,17 @@ Dataset is JSONL. Each line should contain `prompt`, with optional `text` or `na
 {"prompt": "The benefits of renewable energy include", "natural_text": "..."}
 ```
 
+## Original Dataset Sources
+
+- **WikiText-103**  
+  - Hugging Face: [https://huggingface.co/datasets/Salesforce/wikitext](https://huggingface.co/datasets/Salesforce/wikitext)  
+  - Original page: [https://www.salesforce.com/blog/the-wikitext-long-term-dependency-language-modeling-dataset/](https://www.salesforce.com/blog/the-wikitext-long-term-dependency-language-modeling-dataset/)
+- **GSM8K**  
+  - Hugging Face: [https://huggingface.co/datasets/openai/gsm8k](https://huggingface.co/datasets/openai/gsm8k)  
+  - GitHub: [https://github.com/openai/grade-school-math](https://github.com/openai/grade-school-math)
+- **C4**  
+  - Hugging Face: [https://huggingface.co/datasets/allenai/c4](https://huggingface.co/datasets/allenai/c4)
+
 ## Usage
 
 ### 1) Main flow (generation + detection demo)
