@@ -75,6 +75,17 @@ export RLAWM_DATASET="/path/to/processed_c4.json"
 {"prompt": "The benefits of renewable energy include", "natural_text": "..."}
 ```
 
+## 原始数据集来源
+
+- **WikiText-103**  
+  - Hugging Face: [https://huggingface.co/datasets/Salesforce/wikitext](https://huggingface.co/datasets/Salesforce/wikitext)  
+  - 原始页面: [https://www.salesforce.com/blog/the-wikitext-long-term-dependency-language-modeling-dataset/](https://www.salesforce.com/blog/the-wikitext-long-term-dependency-language-modeling-dataset/)
+- **GSM8K**  
+  - Hugging Face: [https://huggingface.co/datasets/openai/gsm8k](https://huggingface.co/datasets/openai/gsm8k)  
+  - GitHub: [https://github.com/openai/grade-school-math](https://github.com/openai/grade-school-math)
+- **C4**  
+  - Hugging Face: [https://huggingface.co/datasets/allenai/c4](https://huggingface.co/datasets/allenai/c4)
+
 ## 使用说明
 
 ### 1. 仅运行主流程（生成 + 检测示例）
