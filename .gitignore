@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.local
+*.pem
+
+# Model checkpoints and large outputs (optional: remove if you want to track small checkpoints)
+rlawm_checkpoint*/
+rlawm_final_*/
+*.pth
+
+# Dataset (optional: repo may only include sample; uncomment if excluding large data)
+# Dataset/*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and results (optional)
+*.log
+quick_test_results_*.json
+rlawm_results_*.json
